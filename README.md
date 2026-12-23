@@ -17,7 +17,7 @@
 ## 구조
 
 ```mermaid
-flowchart LR
+flowchart TB
     U[사용자] --> L[로드 밸런서]
     L --> A["서버 1 (nginx)<br/>가용성 영역 A"]
     L --> B["서버 2 (nginx)<br/>가용성 영역 B"]
